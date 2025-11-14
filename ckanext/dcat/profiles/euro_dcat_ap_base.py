@@ -53,7 +53,22 @@ class BaseEuropeanDCATAPProfile(RDFProfile):
         # Basic fields
         for key, predicate in (
             ("url", DCAT.landingPage),
-            ("version", OWL.versionInfo),
+            ("NamaData", DCT.NamaData),
+            ("kodeInstansi", DCT.kodeInstansi),
+            ("namaInstansi", DCT.namaInstansi),
+            ("idDDP", DCT.idDDP),
+            ("namaDDP", DCT.namaDDP),
+            ("sumberReferensi", DCT.sumberReferensi),
+            ("tahunTersedia", DCT.tahunTersedia),
+            ("kodeSDS", DCT.kodeSDS),
+            ("typeSDS", DCT.typeSDS),
+            ("versiSDS", DCT.versiDS),
+            ("definisi", DCT.definisi),
+            ("ukuran", DCT.ukuran),
+            ("satuan", DCT.satuan),
+            ("klasifikasiPenyajian", DCT.klasifikasiPenyajian),
+            ("kodeReferensi", DCT.kodeReferensi),
+            ("versiKodeReferensi", DCT.versiKodeReferensi),
         ):
             multilingual = key in multilingual_fields
             value = self._object_value(
@@ -103,12 +118,27 @@ class BaseEuropeanDCATAPProfile(RDFProfile):
             ("issued", DCT.issued),
             ("modified", DCT.modified),
             ("identifier", DCT.identifier),
+            ("NamaData", DCT.NamaData),
+            ("kodeInstansi", DCT.kodeInstansi),
+            ("namaInstansi", DCT.namaInstansi),
+            ("idDDP", DCT.idDDP),
+            ("namaDDP", DCT.namaDDP),
+            ("sumberReferensi", DCT.sumberReferensi),
+            ("tahunTersedia", DCT.tahunTersedia),
+            ("kodeSDS", DCT.kodeSDS),
+            ("typeSDS", DCT.typeSDS),
+            ("versiSDS", DCT.versiSDS),
+            ("definisi", DCT.definisi),
+            ("ukuran", DCT.ukuran),
+            ("satuan", DCT.satuan),
+            ("klasifikasiPenyajian", DCT.klasifikasiPenyajian),
+            ("kodeReferensi", DCT.kodeReferensi),
+            ("versiKodeReferensi", DCT.versiKodeReferensi),
             ("version_notes", ADMS.versionNotes),
             ("frequency", DCT.accrualPeriodicity),
             ("provenance", DCT.provenance),
             ("dcat_type", DCT.type),
         ):
-
             multilingual = key in multilingual_fields
             value = self._object_value(
                 dataset_ref, predicate, multilingual=multilingual
@@ -353,11 +383,22 @@ class BaseEuropeanDCATAPProfile(RDFProfile):
             (title_key, DCT.title, None, Literal),
             (notes_key, DCT.description, None, Literal),
             ("url", DCAT.landingPage, None, URIRef, FOAF.Document),
-            ("identifier", DCT.identifier, ["guid", "id"], URIRefOrLiteral),
-            ("version", OWL.versionInfo, ["dcat_version"], Literal),
-            ("version_notes", ADMS.versionNotes, None, Literal),
-            ("frequency", DCT.accrualPeriodicity, None, URIRefOrLiteral, DCT.Frequency),
-            ("dcat_type", DCT.type, None, URIRefOrLiteral),
+            ("NamaData", DCT.NamaData, None, URIRefOrLiteral, DCT.NamaData),
+            ("kodeInstansi", DCT.kodeInstansi, None, URIRefOrLiteral, DCT.kodeInstansi),
+            ("namaInstansi", DCT.namaInstansi, None, URIRefOrLiteral, DCT.namaInstansi),
+            ("idDDP", DCT.idDDP, None, URIRefOrLiteral, DCT.idDDP),
+            ("namaDDP", DCT.namaDDP, None, URIRefOrLiteral, DCT.namaDDP),
+            ("sumberReferensi", DCT.sumberReferensi, None, URIRefOrLiteral, DCT.sumberReferensi),
+            ("tahunTersedia", DCT.tahunTersedia, None, URIRefOrLiteral, DCT,tahunTersedia),
+            ("kodeSDS", DCT.kodeSDS, None, URIRefOrLiteral, DCT.kodeSDS),
+            ("typeSDS", DCT.typeSDS, None, URIRefOrLiteral, DCT.typeSDS),
+            ("versiSDS", DCT.versiSDS, None, URIRefOrLiteral, DCT.versiSDS),
+            ("definisi", DCT.definisi, None, URIRefOrLiteral, DCT.definisi),
+            ("ukuran", DCT.ukuran, None, URIRefOrLiteral, DCT.ukuran),
+            ("satuan", DCT.satuan, None, URIRefOrLiteral, DCT.satuan),
+            ("klasifikasiPenyajian", DCT.klasifikasiPenyajian, None, URIRefOrLiteral, DCT.klasifikasiPenyajian),
+            ("kodeReferensi", DCT.kodeReferensi, None, URIRefOrLiteral, DCT.kodeReferensi),
+            ("versiKodeReferensi", DCT.versiKodeReferensi, None, URIRefOrLiteral, DCT.versiKodeReferensi),
         ]
         self._add_triples_from_dict(dataset_dict, dataset_ref, items)
 

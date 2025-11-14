@@ -10,7 +10,22 @@ def dcat_to_ckan(dcat_dict):
     package_dict['title'] = dcat_dict.get('title')
     package_dict['notes'] = dcat_dict.get('description')
     package_dict['url'] = dcat_dict.get('landingPage')
-
+    package_dict['NamaData'] = dcat_dict.get('NamaData')
+    package_dict['kodeInstansi'] = dcat_dict.get('kodeInstansi')
+    package_dict['namaInstansi'] = dcat_dict.get('namaInstansi')
+    package_dict['idDDP'] = dcat_dict.get('idDDP')
+    package_dict['namaDDP'] = dcat_dict.get('namaDDP')
+    package_dict['sumberReferensi'] = dcat_dict.get('sumberReferensi')
+    package_dict['tahunTersedia'] = dcat_dict.get('tahunTersedia')
+    package_dict['kodeSDS'] = dcat_dict.get('kodeSDS')
+    package_dict['typeSDS'] = dcat_dict.get('typeSDS')
+    package_dict['versiSDS'] = dcat_dict.get('versiSDS')
+    package_dict['definisi'] = dcat_dict.get('definisi')
+    package_dict['ukuran'] = dcat_dict.get('ukuran')
+    package_dict['satuan'] = dcat_dict.get('satuan')
+    package_dict['klasifikasiPenyajian'] = dcat_dict.get('klasifikasiPenyajian')
+    package_dict['kodeReferensi'] = dcat_dict.get('kodeReferensi')
+    package_dict['versiKodeReferensi'] = dcat_dict.get('versiKodeReferensi')
 
     package_dict['tags'] = []
     for keyword in dcat_dict.get('keyword', []):
@@ -83,6 +98,22 @@ def ckan_to_dcat(package_dict):
     dcat_dict['title'] = package_dict.get('title')
     dcat_dict['description'] = package_dict.get('notes')
     dcat_dict['landingPage'] = package_dict.get('url')
+    dcat_dict['NamaData'] = package_dict.get('NamaData')
+    dcat_dict['kodeInstansi'] = package_dict.get('kodeInstansi')
+    dcat_dict['namaInstansi'] = package_dict.get('namaInstansi')
+    dcat_dict['idDDP'] = package_dict.get('idDDP')
+    dcat_dict['namaDDP'] = package_dict.get('namaDDP')
+    dcat_dict['sumberReferensi'] = package_dict.get('sumberReferensi')
+    dcat_dict['tahunTersedia'] = package_dict.get('tahunTersedia')
+    dcat_dict['kodeSDS'] = package_dict.get('kodeSDS')
+    dcat_dict['typeSDS'] = package_dict.get('typeSDS')
+    dcat_dict['versiSDS'] = package_dict.get('versiSDS')
+    dcat_dict['definisi'] = package_dict.get('definisi')
+    dcat_dict['ukuran'] = package_dict.get('ukuran')
+    dcat_dict['satuan'] = package_dict.get('satuan')
+    dcat_dict['klasifikasiPenyajian'] = package_dict.get('klasifikasiPenyajian')
+    dcat_dict['kodeReferensi'] = package_dict.get('kodeReferensi')
+    dcat_dict['versiKodeReferensi'] = package_dict.get('versiKodeReferensi')
 
     # Keywords
     dcat_dict['keyword'] = []
